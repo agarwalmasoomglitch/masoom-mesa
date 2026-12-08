@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex, nofollow" />
+<title>Masoom Agarwal — a pitch for Mesa's Founder's Office</title>
+<meta name="description" content="An independent candidate pitch for the Founder's Office at Mesa School of Business. I rebuilt Mesa's homepage, in Mesa's own design system, to show how I think and what I'd build. Ex-Deloitte, CFA L1, Masters' Union — and the founder of India Invest Better." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#0B1818;
+    --bg-2:#0C1E1B;
+    --card:#0E2926;
+    --card-2:#153a2c;
+    --card-3:#1f4e39;
+    --mint:#6ED190;
+    --mint-soft:rgba(110,209,144,.14);
+    --mint-line:rgba(110,209,144,.28);
+    --lime:#D9E38A;
+    --white:#FEFAF5;
+    --muted:#9DB1A7;
+    --muted-2:#728379;
+    --line:rgba(254,250,245,.10);
+    --line-2:rgba(254,250,245,.16);
+    --cream:#FBF7EE;
+    --cream-2:#F1ECDF;
+    --ink:#143029;
+    --ink-2:#1E3636;
+    --ink-muted:#5C6C68;
+    --maxw:1240px;
+    --r:16px;
+    --r-lg:24px;
+    --ease:cubic-bezier(.2,.7,.2,1);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--white);
+    font-family:'Manrope',system-ui,-apple-system,sans-serif;
+    font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  h1,h2,h3{font-weight:300;line-height:1.1;letter-spacing:-.01em;margin:0}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .b{font-weight:800}
+  .serif{font-family:'Newsreader',Georgia,serif;font-style:italic;font-weight:400}
+  .mint{color:var(--mint)}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--mint)}
+  .section{padding:96px 0;position:relative}
+  @media(max-width:720px){.section{padding:64px 0}}
+
+  /* reveal */
+  .rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+
+  /* pills & buttons */
+  .pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--mint-line);background:var(--mint-soft);
+    border-radius:999px;padding:8px 15px;font-size:13px;font-weight:600;color:var(--white)}
+  .pill .ic{width:17px;height:17px;color:var(--mint);flex:none}
+  .pill.plain{background:transparent;border-color:var(--line-2);color:var(--muted);font-weight:500}
+  .btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 24px;font-size:14px;font-weight:700;
+    transition:transform .25s var(--ease),background .25s,box-shadow .25s;cursor:pointer;border:0}
+  .btn svg{width:17px;height:17px}
+  .btn-lime{background:var(--lime);color:#17261a;box-shadow:0 10px 30px -12px rgba(217,227,138,.5)}
+  .btn-lime:hover{transform:translateY(-2px);background:#e3ec9c}
+  .btn-ghost{background:transparent;border:1px solid var(--line-2);color:var(--white)}
+  .btn-ghost:hover{border-color:var(--mint-line);background:var(--mint-soft)}
+  .btn-dark{background:#0d211d;border:1px solid var(--line-2);color:var(--white)}
+  .btn-dark:hover{border-color:var(--mint-line)}
+
+  /* ---------- NAV ---------- */
+  nav{position:fixed;inset:0 0 auto 0;z-index:80;display:flex;align-items:center;justify-content:space-between;
+    padding:16px 28px;transition:background .4s var(--ease),padding .35s,border-color .4s,backdrop-filter .4s;border-bottom:1px solid transparent}
+  nav.scrolled{background:rgba(9,20,18,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:11px 28px}
+  .logo{display:flex;align-items:center;gap:11px}
+  .mono{width:38px;height:38px;border-radius:11px;background:var(--white);color:#0B1818;display:grid;place-items:center;
+    font-weight:800;font-size:16px;letter-spacing:-.03em;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.1)}
+  .logo .t{display:flex;flex-direction:column;line-height:1.05}
+  .logo .t b{font-weight:800;font-size:15px;letter-spacing:-.01em}
+  .logo .t span{font-size:9.5px;font-weight:700;letter-spacing:.17em;color:var(--mint);text-transform:uppercase;margin-top:2px}
+  .nav-links{display:flex;gap:28px;align-items:center}
+  .nav-links a{font-size:14px;font-weight:500;color:var(--muted);transition:color .25s}
+  .nav-links a:hover{color:var(--white)}
+  .nav-cta{border:1px solid var(--mint-line);color:var(--mint);border-radius:999px;padding:9px 18px;font-size:13.5px;font-weight:700;transition:all .25s}
+  .nav-cta:hover{background:var(--mint);color:#0B1818}
+  @media(max-width:940px){.nav-links{display:none}}
+
+  /* ---------- HERO ---------- */
+  .hero{padding:132px 0 70px;position:relative;overflow:hidden;
+    background:
+      radial-gradient(1100px 560px at 82% -8%,rgba(31,78,57,.72),transparent 60%),
+      radial-gradient(760px 520px at 2% 108%,rgba(110,209,144,.09),transparent 58%),
+      var(--bg);}
+  .hero::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.6;
+    background-image:linear-gradient(rgba(110,209,144,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(110,209,144,.045) 1px,transparent 1px);
+    background-size:62px 62px;mask-image:radial-gradient(820px 560px at 75% 25%,#000,transparent 82%)}
+  .hero-grid{display:grid;grid-template-columns:1.02fr 1.1fr;gap:52px;align-items:center;position:relative;z-index:2}
+  @media(max-width:960px){.hero-grid{grid-template-columns:1fr;gap:38px}}
+  .hero h1{font-size:clamp(33px,4.6vw,58px);margin:20px 0 0;max-width:15ch}
+  .hero h1 .b{color:#fff}
+  .hero .sub{color:rgba(254,250,245,.82);font-size:clamp(15.5px,1.4vw,18px);max-width:52ch;margin:22px 0 0;font-weight:400}
+  .hero .sub b{color:var(--mint);font-weight:700}
+  .meta-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .tag-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+
+  /* video card */
+  .vcard{position:relative;border-radius:var(--r-lg);overflow:hidden;background:#06100e;aspect-ratio:16/10;
+    border:1px solid var(--line-2);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+  .vcard video,.vcard .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .vcard .poster{background:linear-gradient(130deg,#12302a,#0a1a17)}
+  .vcard .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,16,14,.72) 0%,rgba(6,16,14,.25) 45%,transparent 70%);z-index:2}
+  .vcard .ov-text{position:absolute;left:26px;top:30px;z-index:3;max-width:60%}
+  .vcard .ov-text .l{display:inline-block;background:#0B1818;color:#fff;font-weight:800;font-size:clamp(20px,2.5vw,30px);
+    letter-spacing:-.02em;line-height:1.26;padding:2px 10px;border-radius:5px;margin-bottom:5px}
+  .vcard .ov-text .l.plain{background:transparent;padding-left:0}
+  .vcard .ov-text .l.lime{color:var(--lime);background:#0B1818}
+  .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:5;width:74px;height:74px;border-radius:50%;
+    background:rgba(255,255,255,.95);display:grid;place-items:center;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s;
+    box-shadow:0 12px 36px -8px rgba(0,0,0,.5)}
+  .play:hover{transform:translate(-50%,-50%) scale(1.08);box-shadow:0 0 0 10px rgba(255,255,255,.12),0 12px 36px -8px rgba(0,0,0,.5)}
+  .play svg{width:26px;height:26px;margin-left:4px;color:#0B1818}
+  .vcard .dur{position:absolute;left:22px;bottom:22px;z-index:4;display:inline-flex;align-items:center;gap:7px;
+    background:rgba(11,24,24,.82);border:1px solid var(--mint-line);color:var(--white);border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:700}
+  .vcard .dur svg{width:14px;height:14px;color:var(--mint)}
+  .vcard .who{position:absolute;right:20px;bottom:20px;z-index:4;background:rgba(11,24,24,.78);backdrop-filter:blur(6px);
+    border:1px solid var(--line-2);border-radius:12px;padding:10px 14px;text-align:right}
+  .vcard .who b{display:block;font-weight:800;font-size:14px}
+  .vcard .who span{font-size:11.5px;color:var(--mint)}
+  .vcard .vmono{position:absolute;right:16px;top:16px;z-index:4;width:30px;height:30px;border-radius:8px;background:rgba(11,24,24,.6);
+    border:1px solid var(--line-2);display:grid;place-items:center;font-weight:800;font-size:12px;color:#fff}
+  .vcard.playing .poster,.vcard.playing .shade,.vcard.playing .ov-text,.vcard.playing .play,.vcard.playing .dur,.vcard.playing .who,.vcard.playing .vmono{opacity:0;pointer-events:none;transition:opacity .4s}
+
+  /* credentials strip */
+  .creds{margin-top:46px;position:relative;z-index:2;border-top:1px solid var(--line);padding-top:22px;
+    display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+  .creds .lab{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+  .creds .items{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .cred{font-weight:700;font-size:14.5px;color:rgba(254,250,245,.9);display:flex;align-items:center;gap:8px}
+  .cred span{font-weight:500;font-size:12px;color:var(--muted-2)}
+  .cred+.cred::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--mint);opacity:.5;margin-right:14px}
+  .disclaimer-mini{margin-top:18px;font-size:12px;color:var(--muted-2);position:relative;z-index:2}
+
+  /* work-sample ribbon */
+  .ribbon{background:var(--mint-soft);border-top:1px solid var(--mint-line);border-bottom:1px solid var(--mint-line)}
+  .ribbon .wrap{display:flex;align-items:center;gap:18px;padding-top:22px;padding-bottom:22px;flex-wrap:wrap}
+  .ribbon .tagword{font-family:'Newsreader',serif;font-style:italic;font-size:clamp(18px,2vw,24px);color:var(--white)}
+  .ribbon .tagword b{font-style:normal;font-weight:800;color:var(--mint)}
+  .ribbon p{margin:0;color:var(--muted);font-size:14.5px;max-width:58ch}
+
+  /* section header */
+  .shead{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+  .shead h2{font-size:clamp(26px,3.3vw,42px);max-width:20ch}
+  .shead .side{color:var(--muted);max-width:40ch;font-size:15px}
+  .kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:14px;display:flex;align-items:center;gap:11px}
+  .kicker::before{content:"";width:26px;height:1px;background:var(--mint);display:inline-block}
+
+  /* thesis */
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:start}
+  @media(max-width:820px){.two{grid-template-columns:1fr;gap:26px}}
+  .pull{font-size:clamp(22px,2.7vw,33px);font-weight:300;line-height:1.28;letter-spacing:-.01em;max-width:18ch}
+  .pull .b{color:var(--mint)}
+  .note{border-left:2px solid var(--mint);padding:2px 0 2px 20px;color:var(--muted);font-size:15.5px;margin-top:22px}
+  .lede{font-size:clamp(17px,1.7vw,20px);color:rgba(254,250,245,.9);font-weight:400}
+
+  /* stat band (cream) */
+  .cream-band{background:var(--cream);color:var(--ink)}
+  .cream-band .kicker{color:#2f7d53}.cream-band .kicker::before{background:#2f7d53}
+  .cream-band h2{color:var(--ink-2)}
+  .statwrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+  @media(max-width:900px){.statwrap{grid-template-columns:1fr;gap:32px}}
+  .stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px}
+  @media(max-width:560px){.stat-grid{grid-template-columns:1fr 1fr;gap:24px 16px}}
+  .stat .n{font-size:clamp(30px,3.8vw,46px);font-weight:800;letter-spacing:-.02em;color:var(--ink-2);line-height:1}
+  .stat .n .u{color:#2f7d53;font-size:.56em;margin-left:2px;font-weight:800}
+  .stat .l{font-weight:700;font-size:14px;margin-top:8px;color:var(--ink)}
+  .stat .s{font-size:12.5px;color:var(--ink-muted);margin-top:3px}
+  .proof-shot{border-radius:var(--r);overflow:hidden;border:1px solid rgba(20,48,41,.14);box-shadow:0 30px 60px -32px rgba(20,48,41,.4);background:#fff}
+  .proof-shot .cap{padding:11px 16px;font-size:12.5px;color:var(--ink-muted);display:flex;align-items:center;gap:8px;border-top:1px solid rgba(20,48,41,.1)}
+  .proof-shot .cap b{color:var(--ink-2)}
+  .cream-band .foot{margin-top:26px;font-size:12.5px;color:var(--ink-muted)}
+  .cream-band .btn-dark{background:#17261a;color:var(--white)}
+  .cream-band .btn-ghost{border-color:rgba(20,48,41,.22);color:var(--ink-2)}
+  .cream-band .btn-ghost:hover{background:rgba(20,48,41,.05)}
+
+  /* mirror table */
+  .mirror{border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden;background:var(--card)}
+  .mrow{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
+  .mrow:last-child{border-bottom:none}
+  .mrow.head{background:#0c231f}
+  .mcell{padding:19px 24px}
+  .mcell:first-child{border-right:1px solid var(--line)}
+  .mcell .k{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mint);display:block;margin-bottom:7px}
+  .mcell .v{font-size:15px;color:rgba(254,250,245,.88)}
+  .mrow.head .v{font-weight:800;color:#fff;font-size:15.5px}
+  .mrow:not(.head):hover{background:#0f2b26}
+  @media(max-width:620px){.mrow{grid-template-columns:1fr}.mcell:first-child{border-right:none;border-bottom:1px solid var(--line)}}
+
+  /* feature band (podcast) */
+  .feat{border-radius:var(--r-lg);overflow:hidden;border:1px solid var(--line-2);background:linear-gradient(120deg,#0c2420,#0a1a17)}
+  .feat-grid{display:grid;grid-template-columns:.92fr 1.08fr}
+  @media(max-width:860px){.feat-grid{grid-template-columns:1fr}}
+  .feat .ph{position:relative;min-height:340px}
+  .feat .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .feat .ph .chip{position:absolute;left:18px;bottom:18px;z-index:3;background:rgba(11,24,24,.8);border:1px solid var(--line-2);
+    border-radius:10px;padding:8px 12px;font-size:12px}
+  .feat .ph .chip b{font-weight:800}.feat .ph .chip span{color:var(--mint)}
+  .feat .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 60%,#0a1a17)}
+  .feat .body{padding:38px 36px}
+  @media(max-width:860px){.feat .body{padding:30px 24px}}
+  .feat .body h3{font-size:clamp(22px,2.5vw,31px);max-width:17ch}
+  .feat .body h3 .b{color:var(--mint)}
+  .feat .sub{color:var(--muted);margin:16px 0 26px;font-size:15px;max-width:46ch}
+  .fcards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:460px){.fcards{grid-template-columns:1fr}}
+  .fc{background:var(--mint-soft);border:1px solid var(--mint-line);border-radius:14px;padding:16px 17px}
+  .fc .t{font-weight:800;color:var(--mint);font-size:14.5px;margin-bottom:5px}
+  .fc .d{font-size:13px;color:rgba(254,250,245,.82)}
+  .feat .foot{margin-top:24px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+  .feat .foot b{color:var(--white)}
+
+  /* proof gallery */
+  .gal{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+  .gcard{border-radius:var(--r);overflow:hidden;border:1px solid var(--line-2);background:var(--card);position:relative;transition:transform .4s var(--ease),border-color .4s}
+  .gcard:hover{transform:translateY(-4px);border-color:var(--mint-line)}
+  .gcard .im{position:relative;overflow:hidden;background:#06100e}
+  .gcard .im img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+  .gcard:hover .im img{transform:scale(1.04)}
+  .gcard .cap{padding:15px 17px}
+  .gcard .cap .k{font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:6px}
+  .gcard .cap .t{font-size:14.5px;font-weight:600;color:var(--white);line-height:1.4}
+  .g-wide{grid-column:span 8}.g-nar{grid-column:span 4}.g-half{grid-column:span 6}.g-third{grid-column:span 4}
+  @media(max-width:860px){.g-wide,.g-nar,.g-half,.g-third{grid-column:span 6}}
+  @media(max-width:560px){.g-wide,.g-nar,.g-half,.g-third{grid-column:span 12}}
+
+  /* fit cards (numbered) */
+  .fit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+  @media(max-width:760px){.fit-grid{grid-template-columns:1fr}}
+  .fit{position:relative;border:1px solid var(--line-2);border-radius:var(--r);padding:30px 28px;background:var(--card);overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+  .fit:hover{transform:translateY(-4px);border-color:var(--mint-line)}
+  .fit.primary{background:linear-gradient(150deg,#194b37,#0e2b21);border-color:var(--mint-line)}
+  .fit .num{position:absolute;right:20px;top:14px;font-size:62px;font-weight:800;color:transparent;-webkit-text-stroke:1.3px rgba(110,209,144,.35);line-height:1}
+  .fit.primary .num{-webkit-text-stroke-color:rgba(217,227,138,.6)}
+  .fit .role{font-size:21px;font-weight:800;color:#fff;max-width:14ch}
+  .fit .badge{display:inline-block;margin-top:10px;background:var(--lime);color:#17261a;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px}
+  .fit .lab{font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--mint);margin:18px 0 5px}
+  .fit .txt{font-size:14.5px;color:rgba(254,250,245,.85)}
+  .fit .txt.need{color:var(--muted)}
+
+  /* plan phases */
+  .plan{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden}
+  @media(max-width:760px){.plan{grid-template-columns:1fr}}
+  .phase{padding:30px 26px;border-right:1px solid var(--line)}
+  .phase:last-child{border-right:none}
+  @media(max-width:760px){.phase{border-right:none;border-bottom:1px solid var(--line)}.phase:last-child{border-bottom:none}}
+  .phase .ph{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
+  .phase h3{font-size:20px;font-weight:800;color:#fff;margin:9px 0 15px}
+  .phase ul{margin:0;padding:0;list-style:none}
+  .phase li{font-size:14px;color:rgba(254,250,245,.82);padding:9px 0;border-top:1px solid var(--line);display:flex;gap:10px}
+  .phase li::before{content:"";width:15px;height:15px;flex:none;margin-top:3px;background:var(--mint);
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M13 6l6 6-6 6'/></svg>") center/contain no-repeat;
+    mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'><path d='M5 12h14M13 6l6 6-6 6'/></svg>") center/contain no-repeat}
+
+  /* ask */
+  .ask{text-align:center;background:
+      radial-gradient(900px 420px at 50% -10%,rgba(31,78,57,.6),transparent 60%),var(--bg)}
+  .ask h2{font-size:clamp(30px,4.6vw,56px)}
+  .ask h2 .b{color:var(--mint)}
+  .ask .sub{max-width:52ch;margin:20px auto 0;color:rgba(254,250,245,.82);font-size:17px}
+  .ask .cta-row{justify-content:center}
+  .ps{max-width:54ch;margin:48px auto 0;text-align:left;border:1px solid var(--line-2);border-radius:var(--r);padding:26px 28px;background:var(--mint-soft)}
+  .ps .k{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+  .ps p{font-family:'Newsreader',serif;font-style:italic;font-size:17.5px;color:rgba(254,250,245,.92);margin:12px 0 0;line-height:1.55}
+  .ps .sig{margin-top:16px;font-weight:800;font-size:16px}
+  .ps .sig span{display:block;font-weight:500;font-size:12px;color:var(--mint);margin-top:3px}
+
+  footer{border-top:1px solid var(--line);padding:34px 0 50px;color:var(--muted-2);font-size:12.5px;text-align:center}
+  footer a{color:var(--mint)}
+  footer .fl{margin-bottom:10px;color:var(--muted)}
+
+  .progress{position:fixed;inset:0 auto auto 0;height:3px;width:0;background:linear-gradient(90deg,var(--mint),var(--lime));z-index:90}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<nav id="nav">
+  <a class="logo" href="#top" aria-label="Masoom Agarwal">
+    <span class="mono">MA</span>
+    <span class="t"><b>Masoom Agarwal</b><span>A pitch for Mesa · Founder's Office</span></span>
+  </a>
+  <div class="nav-links">
+    <a href="#proof">Proof</a>
+    <a href="#playbook">The playbook</a>
+    <a href="#podcast">Podcast engine</a>
+    <a href="#fit">Where I fit</a>
+    <a href="#plan">First 90 days</a>
+  </div>
+  <a href="#ask" class="nav-cta">Let's talk →</a>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="rv">
+        <div class="eyebrow">A pitch for the Founder's Office · Mesa School of Business</div>
+        <h1 class="disp">The Founder's Office hire who <span class="b">already runs the startup</span> he'd help you build.</h1>
+        <p class="sub">I'm Masoom — ex-<b>Deloitte</b>, <b>CFA Level&nbsp;I</b>, now at <b>Masters' Union</b>. On nights and weekends I built <b>India Invest Better</b>: a finance school where students pitch real stocks into a live ₹20-lakh fund. Same "learn by doing" bet as Mesa — pointed at money.</p>
+        <div class="meta-row">
+          <span class="pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.3 2.3 7.3L12 16.7 5.7 21l2.3-7.3-6-4.3h7.6z"/></svg>Ex-Deloitte · 2 yrs</span>
+          <span class="pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 4-6"/></svg>CFA Level I cleared</span>
+          <span class="pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-6 9 6-9 6-9-6zm0 6l9 6 9-6"/></svg>Masters' Union · MUIF</span>
+        </div>
+        <div class="cta-row">
+          <a href="#proof" class="btn btn-lime">See the proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="#why" class="btn btn-ghost">Why Mesa, why me</a>
+        </div>
+        <div class="tag-row">
+          <span class="pill plain">Learn by building</span>
+          <span class="pill plain">Runs a real startup</span>
+          <span class="pill plain">AI-first operator</span>
+          <span class="pill plain">0 → 1, solo</span>
+        </div>
+      </div>
+
+      <!-- VIDEO CARD -->
+      <div class="rv d1">
+        <div class="vcard" id="vcard">
+          <img class="poster" src="assets/video-poster.jpg" alt="India Invest Better founder video" onerror="this.style.display='none'">
+          <video id="hvideo" preload="metadata" playsinline poster="assets/video-poster.jpg">
+            <source src="assets/founder-video.mp4" type="video/mp4" />
+          </video>
+          <div class="shade"></div>
+          <div class="ov-text">
+            <span class="l">I build.</span><br>
+            <span class="l lime">Here's the proof,</span><br>
+            <span class="l plain" style="font-size:clamp(14px,1.5vw,18px);font-weight:600;color:#fff">90 seconds of it.</span>
+          </div>
+          <div class="play" id="playbtn" role="button" aria-label="Play video" tabindex="0">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </div>
+          <div class="dur" id="durpill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>Watch</div>
+          <div class="who"><b>Masoom Agarwal</b><span>Founder · India Invest Better</span></div>
+          <div class="vmono">MA</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- credentials -->
+    <div class="creds rv d2">
+      <span class="lab">The receipts come from</span>
+      <div class="items">
+        <span class="cred">Deloitte USI <span>Audit, Senior</span></span>
+        <span class="cred">CFA Institute <span>Level I</span></span>
+        <span class="cred">Masters' Union <span>PGP · MUIF</span></span>
+        <span class="cred">Kirori Mal College <span>DU · B.Com (H)</span></span>
+      </div>
+    </div>
+    <p class="disclaimer-mini rv d3">An independent concept by Masoom Agarwal — not affiliated with or endorsed by Mesa School of Business. Built as a job application.</p>
+  </div>
+</header>
+
+<!-- WORK-SAMPLE RIBBON -->
+<section class="ribbon">
+  <div class="wrap">
+    <div class="tagword rv">↳ This page <b>is</b> the work sample.</div>
+    <p class="rv d1">You're hiring for the Founder's Office. So instead of a résumé, I did a piece of the job: I reverse-engineered Mesa's design system and rebuilt your homepage — fonts, colour, layout, the video card — as my application. What follows is how I'd think inside your team.</p>
+  </div>
+</section>
+
+<!-- THESIS -->
+<section class="section" id="thesis">
+  <div class="wrap">
+    <div class="kicker rv">01 — The thesis</div>
+    <div class="two">
+      <div class="rv">
+        <p class="pull">Mesa's bet is that you don't learn business in a lecture — you learn it by <span class="b">building something real</span>, selling it, and owning the outcome.</p>
+      </div>
+      <div class="rv d1">
+        <p class="lede" style="margin-bottom:18px">I didn't read that thesis. I've been running it.</p>
+        <p style="color:var(--muted);font-size:15.5px">With no team and no budget, I'm building a finance-education company whose students research and pitch real stocks into a real ₹20-lakh portfolio — no paper trading, every pick with the student's name on it. It's the same idea Mesa is built on, pointed at the thing Indians lose the most money to: the market.</p>
+        <div class="note">I run every function alone — product, content, sales, ops, and landing guests — while doing my PGP at a peer new-age business school. I already live in the industry Mesa is reinventing.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACTION / STAT BAND -->
+<section class="section cream-band" id="proof">
+  <div class="wrap">
+    <div class="kicker rv">02 — Traction</div>
+    <div class="shead">
+      <h2 class="rv">What one person, starting at <b class="b" style="color:#2f7d53">zero</b>, can actually move.</h2>
+      <p class="side rv d1">The numbers a founder's office cares about: did this person make something happen with nothing but their own hands?</p>
+    </div>
+    <div class="statwrap">
+      <div class="stat-grid rv d1">
+        <div class="stat"><div class="n" data-count="9.1" data-dec="1">0<span class="u">K</span></div><div class="l">Watch hours</div><div class="s">From a channel that began at 0.</div></div>
+        <div class="stat"><div class="n" data-count="1.6" data-dec="1">0<span class="u">L</span></div><div class="l">Total views</div><div class="s">Built & edited solo.</div></div>
+        <div class="stat"><div class="n">+<span data-count="594">0</span></div><div class="l">Subscribers · 90 days</div><div class="s">Organic, no ad spend.</div></div>
+        <div class="stat"><div class="n">₹<span data-count="20">0</span><span class="u">L</span></div><div class="l">Live student fund</div><div class="s">Real capital, public scoreboard.</div></div>
+        <div class="stat"><div class="n"><span data-count="500">0</span>+</div><div class="l">Learners taught</div><div class="s">Sessions across DU & communities.</div></div>
+        <div class="stat"><div class="n">6<span class="u">h</span>11<span class="u">m</span></div><div class="l">Course on Udemy</div><div class="s">11 lectures, published & live.</div></div>
+      </div>
+      <div class="rv d2">
+        <div class="proof-shot">
+          <img src="assets/youtube-proof.png" alt="India Invest Better — YouTube Studio analytics" loading="lazy">
+          <div class="cap"><b>YouTube Studio</b> · India Invest Better — 1.6L views, 9.1K watch hours, +594 subs</div>
+        </div>
+        <div class="cta-row" style="margin-top:20px">
+          <a href="https://www.youtube.com/@indiainvestbetter" target="_blank" rel="noopener" class="btn btn-dark">See the channel <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="https://www.udemy.com/course/stock-market-for-beginners-to-pro-complete-investing-course/" target="_blank" rel="noopener" class="btn btn-ghost">The Udemy course</a>
+        </div>
+      </div>
+    </div>
+    <p class="foot rv">Watch-time, view and subscriber figures from YouTube Studio analytics for @indiainvestbetter. The ₹20-lakh fund is designed and in build.</p>
+  </div>
+</section>
+
+<!-- PLAYBOOK / MIRROR -->
+<section class="section" id="playbook">
+  <div class="wrap">
+    <div class="kicker rv">03 — The playbook</div>
+    <div class="shead">
+      <h2 class="rv">India Invest Better is <b class="b">Mesa's playbook</b>, applied to money.</h2>
+      <p class="side rv d1">I didn't copy the model — I arrived at it independently, because it's the only way adults actually learn. Line it up against how Mesa teaches and it's the same philosophy, different subject.</p>
+    </div>
+    <div class="mirror rv d1">
+      <div class="mrow head">
+        <div class="mcell"><span class="k">How Mesa teaches</span><span class="v">The Mesa pillar</span></div>
+        <div class="mcell"><span class="k">What I already built</span><span class="v">Inside India Invest Better</span></div>
+      </div>
+      <div class="mrow">
+        <div class="mcell"><span class="k">Learn by building</span><span class="v">Build and run real businesses, not case studies on paper.</span></div>
+        <div class="mcell"><span class="k">Live ₹20L fund</span><span class="v">Students pitch real stocks into real capital — no paper trading, results public.</span></div>
+      </div>
+      <div class="mrow">
+        <div class="mcell"><span class="k">CXO & founder-led classes</span><span class="v">Taught by people who've actually done the job.</span></div>
+        <div class="mcell"><span class="k">Practitioner-only faculty</span><span class="v">Only PMS / AIF / mutual-fund managers and SEBI-registered advisers teach.</span></div>
+      </div>
+      <div class="mrow">
+        <div class="mcell"><span class="k">Demo Day · pitch to VCs</span><span class="v">Defend your work live in front of investors.</span></div>
+        <div class="mcell"><span class="k">Pitch Day · investment committee</span><span class="v">Students defend memos to real fund managers; approved ideas get bought.</span></div>
+      </div>
+      <div class="mrow">
+        <div class="mcell"><span class="k">New-age, anti-theory curriculum</span><span class="v">Skills the market pays for, not textbook abstraction.</span></div>
+        <div class="mcell"><span class="k">Forensics + sector rulebooks</span><span class="v">Catch frauds in real filings; learn the one metric that matters per industry.</span></div>
+      </div>
+      <div class="mrow">
+        <div class="mcell"><span class="k">Outcomes = ownership</span><span class="v">Measured by responsibility earned, not a certificate.</span></div>
+        <div class="mcell"><span class="k">A real track record</span><span class="v">Graduates leave with committee-reviewed memos and a live, named pitch record.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PODCAST ENGINE -->
+<section class="section" id="podcast">
+  <div class="wrap">
+    <div class="kicker rv">04 — The founder-relations engine</div>
+    <div class="feat rv d1">
+      <div class="feat-grid">
+        <div class="ph">
+          <img src="assets/podcast-wide.png" alt="Masoom interviewing a senior economist on the India Invest Better podcast" loading="lazy">
+          <div class="chip"><b>On the record</b> · <span>India's top finance voices</span></div>
+        </div>
+        <div class="body">
+          <h3>How I get India's top finance voices on camera — with <b class="b">zero audience</b>.</h3>
+          <p class="sub">The podcast was never "just content." It's my go-to-market, my research and my network at once — the exact muscle Mesa flexes to bring 100+ founders to campus. I built it by hand.</p>
+          <div class="fcards">
+            <div class="fc"><div class="t">01 · A sharp ask</div><div class="d">Cold outreach to economists, fund managers and bankers — framed as a conversation worth their time, not a favour.</div></div>
+            <div class="fc"><div class="t">02 · A real interview</div><div class="d">They come on camera. The quality of the questions earns the next yes before the episode even airs.</div></div>
+            <div class="fc"><div class="t">03 · Trust transfers</div><div class="d">Their name lends authority; their audience meets mine. Credibility compounds.</div></div>
+            <div class="fc"><div class="t">04 · The flywheel</div><div class="d">"I just spoke with ___" turns the next cold ask warm. The network builds itself.</div></div>
+          </div>
+          <div class="foot">→ This is the hardest, least-teachable part of Mesa's model: convincing busy, high-status builders to show up for students. <b>I've proven I can do it with nothing to offer but the quality of the ask.</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF GALLERY -->
+<section class="section" id="gallery">
+  <div class="wrap">
+    <div class="kicker rv">05 — A peek at the work</div>
+    <div class="shead">
+      <h2 class="rv">Not slides about the work. <b class="b">The work.</b></h2>
+      <p class="side rv d1">Thumbnails, sets, scripts, analytics — all made solo. The craft a growth-and-content hire brings, shown rather than claimed.</p>
+    </div>
+    <div class="gal">
+      <div class="gcard g-wide rv d1">
+        <div class="im" style="aspect-ratio:16/7"><img src="assets/podcast-wide-2.jpg" alt="Podcast studio set"></div>
+        <div class="cap"><div class="k">The set</div><div class="t">A studio built to make serious finance feel premium — and make guests want to say yes.</div></div>
+      </div>
+      <div class="gcard g-nar rv d2">
+        <div class="im" style="aspect-ratio:3/4"><img src="assets/udemy-cover.jpg" alt="Udemy course cover"></div>
+        <div class="cap"><div class="k">Taught & shipped</div><div class="t">"Stock Market for Beginners to Pro" — a full course, live on Udemy.</div></div>
+      </div>
+      <div class="gcard g-third rv d1">
+        <div class="im" style="aspect-ratio:16/10"><img src="assets/thumbnail.png" alt="You're Investing Wrong thumbnail"></div>
+        <div class="cap"><div class="k">The hook</div><div class="t">Thumbnails & titles engineered for the click — then the retention.</div></div>
+      </div>
+      <div class="gcard g-third rv d2">
+        <div class="im" style="aspect-ratio:16/10"><img src="assets/cta-frame.jpg" alt="Content call-to-action frame"></div>
+        <div class="cap"><div class="k">The funnel</div><div class="t">Every video ends in a conversion path — watch → form → learner.</div></div>
+      </div>
+      <div class="gcard g-third rv d3">
+        <div class="im" style="aspect-ratio:16/10"><img src="assets/me.jpg" alt="Masoom Agarwal"></div>
+        <div class="cap"><div class="k">The operator</div><div class="t">One person doing the job of a small team — and enjoying it.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIT -->
+<section class="section" id="fit">
+  <div class="wrap">
+    <div class="kicker rv">06 — Where I plug into Mesa</div>
+    <div class="shead">
+      <h2 class="rv">One role I'm aiming for. <b class="b">Four I've already rehearsed, solo.</b></h2>
+      <p class="side rv d1">I want the Founder's Office — the generalist seat that owns ambiguous, high-leverage problems end to end. But I'd bring proof to any of these.</p>
+    </div>
+    <div class="fit-grid">
+      <div class="fit primary rv d1">
+        <div class="num">01</div>
+        <div class="role">Founder's Office</div>
+        <div class="badge">Where I'd start</div>
+        <div class="lab">What Mesa needs</div>
+        <div class="txt need">A generalist who owns ambiguous problems end to end — and just makes them happen.</div>
+        <div class="lab">What I've done</div>
+        <div class="txt">Run every function of a company alone — product, content, sales, ops, hiring guests, fundraising a student fund. Comfortable with zero structure and full ownership.</div>
+      </div>
+      <div class="fit rv d2">
+        <div class="num">02</div>
+        <div class="role">Brand, Growth & Content</div>
+        <div class="lab">What Mesa needs</div>
+        <div class="txt need">Fill the top of the funnel, build an owned audience, make admissions content that converts.</div>
+        <div class="lab">What I've done</div>
+        <div class="txt">Grew a channel 0 → 9.1K watch hours & 1.6L views solo. Built a conversion-focused brand and site from scratch in this exact category.</div>
+      </div>
+      <div class="fit rv d1">
+        <div class="num">03</div>
+        <div class="role">Partnerships & Founder relations</div>
+        <div class="lab">What Mesa needs</div>
+        <div class="txt need">Bring founders, mentors and employers to campus — and keep them engaged across cohorts.</div>
+        <div class="txt" style="margin-top:5px"><span class="lab" style="margin-top:14px">What I've done</span>Landed India's top fund managers and economists on camera, cold. High-status relationship-building is my proven loop.</div>
+      </div>
+      <div class="fit rv d2">
+        <div class="num">04</div>
+        <div class="role">Academics & Curriculum</div>
+        <div class="lab">What Mesa needs</div>
+        <div class="txt need">Practice-first curriculum, practitioner faculty, and AI-assisted content workflows.</div>
+        <div class="lab">What I've done</div>
+        <div class="txt">Designed a multi-stage curriculum end to end and teach it on Udemy & YouTube. I use AI daily to build and structure teaching material.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST 90 DAYS -->
+<section class="section" id="plan">
+  <div class="wrap">
+    <div class="kicker rv">07 — My first 90 days</div>
+    <div class="shead">
+      <h2 class="rv">I don't need onboarding to <b class="b">start creating value.</b></h2>
+      <p class="side rv d1">A concrete plan to de-risk the hire. The specifics would flex with the role; the bias to ship wouldn't.</p>
+    </div>
+    <div class="plan rv d1">
+      <div class="phase">
+        <div class="ph">Days 0–30 · Learn</div>
+        <h3>Absorb the machine</h3>
+        <ul>
+          <li>Sit in on classes, admissions calls & founder sessions</li>
+          <li>Map the content & admissions funnel end to end</li>
+          <li>Audit what converts applicants — and what doesn't</li>
+        </ul>
+      </div>
+      <div class="phase">
+        <div class="ph">Days 31–60 · Ship small</div>
+        <h3>First proof of value</h3>
+        <ul>
+          <li>Launch a founder-interview series for Mesa</li>
+          <li>Rebuild one admissions asset and A/B test it</li>
+          <li>Stand up an AI workflow for faster content</li>
+        </ul>
+      </div>
+      <div class="phase">
+        <div class="ph">Days 61–90 · Own it</div>
+        <h3>Take real responsibility</h3>
+        <ul>
+          <li>Own a channel or a slice of the curriculum/brand</li>
+          <li>Bring 3 new founders / partners to campus</li>
+          <li>Set a measurable target and report against it</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY + ASK -->
+<section class="section ask" id="why">
+  <div class="wrap">
+    <div class="kicker rv" style="justify-content:center">08 — The ask</div>
+    <h2 class="rv">The ask is simple: <span class="b">30 minutes.</span></h2>
+    <p class="sub rv d1">Let me walk you through what I've built and where I'd move the needle fastest at Mesa. If I'm right, you'll have found someone who already believes what you believe — and has the receipts.</p>
+    <div class="cta-row rv d1">
+      <a href="mailto:agarwalmasoom633@gmail.com?subject=Founder's%20Office%20at%20Mesa%20—%20Masoom" class="btn btn-lime">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="https://www.linkedin.com/in/masoomagarwall/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+      <a href="https://indiainvestbetter.in/" target="_blank" rel="noopener" class="btn btn-ghost">India Invest Better</a>
+    </div>
+    <div class="ps rv d2">
+      <div class="k">P.S.</div>
+      <p>Mesa says outcomes aren't measured by placements, but by the responsibility you earn. I've spent the last year earning it the hard way — with no one assigning it to me. I'd like to do that for Mesa, with a team behind me for the first time.</p>
+      <div class="sig">Masoom Agarwal<span>Builder · Educator · indiainvestbetter.in</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fl">Made by Masoom Agarwal as a job application · Mesa's design language recreated as a work sample, not copied for reuse.</div>
+    An independent concept — not affiliated with or endorsed by Mesa School of Business. ·
+    <a href="mailto:agarwalmasoom633@gmail.com">agarwalmasoom633@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+  const nav=document.getElementById('nav'), prog=document.getElementById('progress');
+  function onScroll(){
+    const y=window.scrollY;
+    nav.classList.toggle('scrolled', y>36);
+    const h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?(y/h*100):0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.14});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+  // count up
+  function animate(el){
+    const dec=parseInt(el.dataset.dec||'0');
+    const target=parseFloat(el.dataset.count);
+    let s=null,dur=1300;
+    function f(ts){if(!s)s=ts;const p=Math.min((ts-s)/dur,1);const e=1-Math.pow(1-p,3);
+      let v=e*target; el.textContent = dec? v.toFixed(dec) : Math.floor(v).toLocaleString('en-IN');
+      if(p<1)requestAnimationFrame(f); else el.textContent = dec? target.toFixed(dec) : target.toLocaleString('en-IN');}
+    requestAnimationFrame(f);
+  }
+  const co=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){animate(e.target);co.unobserve(e.target)}})},{threshold:.7});
+  document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
+
+  // video
+  const vcard=document.getElementById('vcard'), video=document.getElementById('hvideo'),
+        playbtn=document.getElementById('playbtn'), durpill=document.getElementById('durpill');
+  function fmt(s){const m=Math.floor(s/60),ss=Math.round(s%60);return m+':'+String(ss).padStart(2,'0');}
+  video.addEventListener('loadedmetadata',()=>{
+    if(video.duration && isFinite(video.duration)){
+      durpill.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2" stroke-linecap="round"/></svg>'+fmt(video.duration);
+    }
+  });
+  function playVid(){vcard.classList.add('playing');video.setAttribute('controls','');try{video.currentTime=0;}catch(e){}video.play();}
+  playbtn.addEventListener('click',playVid);
+  playbtn.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();playVid()}});
+</script>
+</body>
+</html>
