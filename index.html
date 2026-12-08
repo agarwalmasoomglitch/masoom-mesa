@@ -181,6 +181,10 @@
   .pull .b{color:var(--mint)}
   .note{border-left:2px solid var(--mint);padding:2px 0 2px 20px;color:var(--muted);font-size:15.5px;margin-top:22px}
   .lede{font-size:clamp(17px,1.7vw,20px);color:rgba(254,250,245,.9);font-weight:400}
+  .runrow{border-left:2px solid var(--mint);padding-left:20px}
+  .runlab{display:block;font-size:11.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}
+  .runchips{display:flex;flex-wrap:wrap;gap:8px}
+  .runchips span{font-size:12.5px;font-weight:600;color:rgba(254,250,245,.9);background:var(--mint-soft);border:1px solid var(--mint-line);border-radius:999px;padding:6px 13px}
 
   /* stat band (cream) */
   .cream-band{background:var(--cream);color:var(--ink)}
@@ -204,6 +208,9 @@
 
   /* mirror table */
   .mirror{border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden;background:var(--card)}
+  .eqwrap{display:flex;justify-content:center;position:relative;z-index:5;margin-bottom:-14px}
+  .eqbadge{display:inline-block;background:var(--lime);color:#17261a;font-size:11px;font-weight:800;letter-spacing:.05em;
+    text-transform:uppercase;padding:6px 15px;border-radius:999px;box-shadow:0 10px 22px -10px rgba(0,0,0,.7)}
   .mrow{display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid var(--line)}
   .mrow:last-child{border-bottom:none}
   .mrow.head{background:#0c231f}
@@ -361,7 +368,7 @@
       <div class="rv">
         <div class="eyebrow">A pitch for the Founder's Office · Mesa School of Business</div>
         <h1 class="disp">The Founder's Office hire who <span class="b">already runs the startup</span> he'd help you build.</h1>
-        <p class="sub">I'm Masoom — ex-<b>Deloitte</b>, <b>CFA Level&nbsp;I</b>, now at <b>Masters' Union</b>. On nights and weekends I built <b>India Invest Better</b>: a finance school where students pitch real stocks into a live ₹20-lakh fund. Same "learn by doing" bet as Mesa — pointed at money.</p>
+        <p class="sub">I'm Masoom. Solo, on nights and weekends, I built <b>India Invest Better</b> — a finance school where students pitch real stocks into a live ₹20-lakh fund. The same <b>learn-by-doing</b> bet as Mesa, pointed at money.</p>
         <div class="meta-row">
           <span class="pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.4H22l-6 4.3 2.3 7.3L12 16.7 5.7 21l2.3-7.3-6-4.3h7.6z"/></svg>Ex-Deloitte · 2 yrs</span>
           <span class="pill"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5m0 14h16M8 15l3-4 3 2 4-6"/></svg>CFA Level I cleared</span>
@@ -371,12 +378,6 @@
           <a href="#proof" class="btn btn-lime">See the proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
           <a href="#ask" class="btn btn-ghost">Why Mesa, why me</a>
           <a href="assets/Masoom-Agarwal-Resume.pdf" download class="btn btn-dark">Résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-        </div>
-        <div class="tag-row">
-          <span class="pill plain">Learn by building</span>
-          <span class="pill plain">Runs a real startup</span>
-          <span class="pill plain">AI-first operator</span>
-          <span class="pill plain">0 → 1, solo</span>
         </div>
       </div>
 
@@ -434,9 +435,14 @@
         <p class="pull">Mesa's bet is that you don't learn business in a lecture — you learn it by <span class="b">building something real</span>, selling it, and owning the outcome.</p>
       </div>
       <div class="rv d1">
-        <p class="lede" style="margin-bottom:18px">I didn't read that thesis. I've been running it.</p>
-        <p style="color:var(--muted);font-size:15.5px">With no team and no budget, I'm building a finance-education company whose students research and pitch real stocks into a real ₹20-lakh portfolio — no paper trading, every pick with the student's name on it. It's the same idea Mesa is built on, pointed at the thing Indians lose the most money to: the market.</p>
-        <div class="note">I run every function alone — product, content, sales, ops, and landing guests — while doing my PGP at a peer new-age business school. I already live in the industry Mesa is reinventing.</div>
+        <p class="lede" style="margin-bottom:16px">I didn't read that thesis. I've been running it.</p>
+        <p style="color:var(--muted);font-size:15.5px;margin:0 0 22px">No team, no budget — students pitch real stocks into a real ₹20-lakh portfolio, every pick with their name on it. The same bet Mesa is built on, pointed at where Indians lose the most money: the market.</p>
+        <div class="runrow">
+          <span class="runlab">And I run all of it, alone</span>
+          <div class="runchips">
+            <span>Product</span><span>Content</span><span>Sales</span><span>Ops</span><span>Guest booking</span><span>Fundraising</span>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -482,31 +488,34 @@
       <h2 class="rv">India Invest Better is <b class="b">Mesa's playbook</b>, applied to money.</h2>
       <p class="side rv d1">I didn't copy the model — I arrived at it independently, because it's the only way adults actually learn. Line it up against how Mesa teaches and it's the same philosophy, different subject.</p>
     </div>
-    <div class="mirror rv d1">
+    <div class="rv d1">
+    <div class="eqwrap"><span class="eqbadge">Mesa's pillar ≈ what I built</span></div>
+    <div class="mirror">
       <div class="mrow head">
         <div class="mcell"><span class="k">How Mesa teaches</span><span class="v">The Mesa pillar</span></div>
         <div class="mcell"><span class="k">What I already built</span><span class="v">Inside India Invest Better</span></div>
       </div>
       <div class="mrow">
-        <div class="mcell"><span class="k">Learn by building</span><span class="v">Build and run real businesses, not case studies on paper.</span></div>
-        <div class="mcell"><span class="k">Live ₹20L fund</span><span class="v">Students pitch real stocks into real capital — no paper trading, results public.</span></div>
+        <div class="mcell"><span class="k">Learn by building</span><span class="v">Real businesses, not paper case studies.</span></div>
+        <div class="mcell"><span class="k">Live ₹20L fund</span><span class="v">Real stocks into real capital — no paper trading, results public.</span></div>
       </div>
       <div class="mrow">
-        <div class="mcell"><span class="k">CXO & founder-led classes</span><span class="v">Taught by people who've actually done the job.</span></div>
-        <div class="mcell"><span class="k">Practitioner-only faculty</span><span class="v">Only PMS / AIF / mutual-fund managers and SEBI-registered advisers teach.</span></div>
+        <div class="mcell"><span class="k">CXO & founder-led classes</span><span class="v">Taught by people who've done the job.</span></div>
+        <div class="mcell"><span class="k">Practitioner-only faculty</span><span class="v">Only PMS / AIF / MF managers & SEBI advisers teach.</span></div>
       </div>
       <div class="mrow">
-        <div class="mcell"><span class="k">Demo Day · pitch to VCs</span><span class="v">Defend your work live in front of investors.</span></div>
-        <div class="mcell"><span class="k">Pitch Day · investment committee</span><span class="v">Students defend memos to real fund managers; approved ideas get bought.</span></div>
+        <div class="mcell"><span class="k">Demo Day · pitch to VCs</span><span class="v">Defend your work live to investors.</span></div>
+        <div class="mcell"><span class="k">Pitch Day · investment committee</span><span class="v">Memos defended to real fund managers; winners get bought.</span></div>
       </div>
       <div class="mrow">
-        <div class="mcell"><span class="k">New-age, anti-theory curriculum</span><span class="v">Skills the market pays for, not textbook abstraction.</span></div>
-        <div class="mcell"><span class="k">Forensics + sector rulebooks</span><span class="v">Catch frauds in real filings; learn the one metric that matters per industry.</span></div>
+        <div class="mcell"><span class="k">New-age, anti-theory curriculum</span><span class="v">Skills the market pays for, not theory.</span></div>
+        <div class="mcell"><span class="k">Forensics + sector rulebooks</span><span class="v">Spot frauds in real filings; the one metric that matters per sector.</span></div>
       </div>
       <div class="mrow">
-        <div class="mcell"><span class="k">Outcomes = ownership</span><span class="v">Measured by responsibility earned, not a certificate.</span></div>
-        <div class="mcell"><span class="k">A real track record</span><span class="v">Graduates leave with committee-reviewed memos and a live, named pitch record.</span></div>
+        <div class="mcell"><span class="k">Outcomes = ownership</span><span class="v">Responsibility earned, not a certificate.</span></div>
+        <div class="mcell"><span class="k">A real track record</span><span class="v">Graduates leave with a live, named pitch record.</span></div>
       </div>
+    </div>
     </div>
   </div>
 </section>
@@ -597,7 +606,7 @@
         <div class="lab">What Mesa needs</div>
         <div class="txt need">A generalist who owns ambiguous problems end to end — and just makes them happen.</div>
         <div class="lab">What I've done</div>
-        <div class="txt">Run every function of a company alone — product, content, sales, ops, hiring guests, fundraising a student fund. Comfortable with zero structure and full ownership.</div>
+        <div class="txt">Run every function of a company alone — product, content, sales, ops, guests, a student fund. At home in zero structure and full ownership.</div>
       </div>
       <div class="fit rv d2">
         <div class="num">02</div>
@@ -611,8 +620,9 @@
         <div class="num">03</div>
         <div class="role">Partnerships & Founder relations</div>
         <div class="lab">What Mesa needs</div>
-        <div class="txt need">Bring founders, mentors and employers to campus — and keep them engaged across cohorts.</div>
-        <div class="txt" style="margin-top:5px"><span class="lab" style="margin-top:14px">What I've done</span>Landed India's top fund managers and economists on camera, cold. High-status relationship-building is my proven loop.</div>
+        <div class="txt need">Bring founders, mentors and employers to campus — and keep them close across cohorts.</div>
+        <div class="lab">What I've done</div>
+        <div class="txt">Landed India's top fund managers and economists on camera, cold. High-status relationship-building is my proven loop.</div>
       </div>
       <div class="fit rv d2">
         <div class="num">04</div>
