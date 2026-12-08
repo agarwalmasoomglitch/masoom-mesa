@@ -280,23 +280,21 @@
   .gal-2 .gcard{flex:0 1 370px}
 
   /* funnel section */
-  .funnel-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:40px;align-items:stretch}
-  @media(max-width:860px){.funnel-grid{grid-template-columns:1fr;gap:26px}}
-  .funnel-body{display:flex;flex-direction:column;justify-content:center}
-  .funnel-shot{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line-2);
-    box-shadow:0 34px 66px -34px rgba(0,0,0,.75);background:#06100e;aspect-ratio:4/5}
-  .funnel-shot img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block}
-  .fs-tag{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(4,12,10,.78);backdrop-filter:blur(5px);
-    border:1px solid var(--mint-line);color:var(--mint);font-size:11px;font-weight:700;padding:5px 11px;border-radius:999px}
-  .fsteps{display:flex;flex-direction:column;gap:12px}
+  .funnel-hero{position:relative;max-width:980px;margin:0 auto;border-radius:var(--r);overflow:hidden;
+    border:1px solid var(--line-2);box-shadow:0 34px 66px -34px rgba(0,0,0,.75);background:#06100e}
+  .funnel-hero img{width:100%;height:auto;display:block}
+  .fs-tag{position:absolute;left:16px;bottom:16px;z-index:2;background:rgba(4,12,10,.8);backdrop-filter:blur(5px);
+    border:1px solid var(--mint-line);color:var(--mint);font-size:11.5px;font-weight:700;padding:6px 12px;border-radius:999px}
+  .fsteps-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:980px;margin:20px auto 0}
+  @media(max-width:560px){.fsteps-row{grid-template-columns:1fr}}
   .fstep{display:flex;gap:15px;align-items:flex-start;border:1px solid var(--line-2);background:var(--card);
-    border-radius:14px;padding:15px 17px;transition:border-color .3s,transform .3s var(--ease)}
-  .fstep:hover{border-color:var(--mint-line);transform:translateX(3px)}
+    border-radius:14px;padding:16px 18px;transition:border-color .3s,transform .3s var(--ease)}
+  .fstep:hover{border-color:var(--mint-line);transform:translateY(-3px)}
   .fnum{flex:none;width:33px;height:33px;border-radius:9px;background:var(--mint-soft);border:1px solid var(--mint-line);
     color:var(--mint);font-weight:800;font-size:13.5px;display:grid;place-items:center;margin-top:1px}
   .fstep b{display:block;font-size:15px;font-weight:800;color:#fff;line-height:1.25}
   .fstep p{margin:3px 0 0;font-size:13.5px;color:var(--muted);line-height:1.5}
-  .mesa-funnel{margin-top:20px;border:1px solid var(--mint-line);border-radius:var(--r);padding:24px 26px;
+  .mesa-funnel{max-width:980px;margin:22px auto 0;border:1px solid var(--mint-line);border-radius:var(--r);padding:24px 26px;
     background:linear-gradient(120deg,var(--mint-soft),transparent 80%)}
   .mesa-funnel .mf-k{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);
     display:flex;align-items:center;gap:10px;margin-bottom:11px}
@@ -622,19 +620,15 @@
       <h2 class="rv">With <b class="b">zero ad spend</b>, every video becomes a lead.</h2>
       <p class="side rv d1">Attention is easy to rent and hard to convert. I built a path that turns a casual viewer into a named lead for my course — the exact machine Mesa needs for admissions.</p>
     </div>
-    <div class="funnel-grid rv d1">
-      <div class="funnel-shot">
-        <img src="assets/cta-clean.jpg" alt="End-of-video call-to-action: link in the description, then fill the form">
-        <span class="fs-tag">In-video CTA · on every upload</span>
-      </div>
-      <div class="funnel-body">
-        <div class="fsteps">
-          <div class="fstep"><span class="fnum">01</span><div><b>Free value, in public</b><p>Finance content that actually teaches — the honest hook that earns the click.</p></div></div>
-          <div class="fstep"><span class="fnum">02</span><div><b>A CTA inside every video</b><p>"Want to learn it properly? Link in the description." Attention is pointed somewhere.</p></div></div>
-          <div class="fstep"><span class="fnum">03</span><div><b>Link → form</b><p>The description link drops them onto a form — I capture an intent-rich, named lead.</p></div></div>
-          <div class="fstep"><span class="fnum">04</span><div><b>Form → learner</b><p>Qualified leads convert into paid course enrolments. No ad budget, ever.</p></div></div>
-        </div>
-      </div>
+    <div class="funnel-hero rv d1">
+      <img src="assets/cta-clean.jpg" alt="End-of-video call-to-action over Masoom on camera: Want to learn it properly? Link in the description, then fill the form">
+      <span class="fs-tag">In-video CTA · on every upload</span>
+    </div>
+    <div class="fsteps-row rv d1">
+      <div class="fstep"><span class="fnum">01</span><div><b>Free value, in public</b><p>Finance content that actually teaches — the honest hook that earns the click.</p></div></div>
+      <div class="fstep"><span class="fnum">02</span><div><b>A CTA inside every video</b><p>"Want to learn it properly? Link in the description." Attention is pointed somewhere.</p></div></div>
+      <div class="fstep"><span class="fnum">03</span><div><b>Link → form</b><p>The description link drops them onto a form — I capture an intent-rich, named lead.</p></div></div>
+      <div class="fstep"><span class="fnum">04</span><div><b>Form → learner</b><p>Qualified leads convert into paid course enrolments. No ad budget, ever.</p></div></div>
     </div>
     <div class="mesa-funnel rv d1">
       <div class="mf-k">What this unlocks for Mesa</div>
