@@ -6,6 +6,20 @@
 <meta name="robots" content="noindex, nofollow" />
 <title>Masoom Agarwal — a pitch for Mesa's Founder's Office</title>
 <meta name="description" content="An independent candidate pitch for the Founder's Office at Mesa School of Business. I rebuilt Mesa's homepage, in Mesa's own design system, to show how I think and what I'd build. Ex-Deloitte, CFA L1, Masters' Union — and the founder of India Invest Better." />
+<meta name="theme-color" content="#0B1818" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%23FEFAF5'/%3E%3Ctext x='32' y='44' font-family='Arial,Helvetica,sans-serif' font-size='31' font-weight='bold' text-anchor='middle' fill='%230B1818'%3EMA%3C/text%3E%3C/svg%3E" />
+<!-- Social share preview -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Masoom Agarwal — a pitch for Mesa's Founder's Office" />
+<meta property="og:description" content="I rebuilt Mesa's homepage in Mesa's own design system to show how I think and what I'd build. Ex-Deloitte, CFA L1, Masters' Union — founder of India Invest Better." />
+<meta property="og:image" content="https://agarwalmasoomglitch.github.io/masoom-mesa/assets/og-cover.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://agarwalmasoomglitch.github.io/masoom-mesa/" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Masoom Agarwal — a pitch for Mesa's Founder's Office" />
+<meta name="twitter:description" content="A work-sample pitch for Mesa's Founder's Office. Ex-Deloitte, CFA L1 — founder of India Invest Better." />
+<meta name="twitter:image" content="https://agarwalmasoomglitch.github.io/masoom-mesa/assets/og-cover.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Newsreader:ital,opsz,wght@1,6..72,300;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
@@ -36,7 +50,7 @@
     --ease:cubic-bezier(.2,.7,.2,1);
   }
   *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
+  html{scroll-behavior:smooth;scroll-padding-top:82px}
   body{
     margin:0;background:var(--bg);color:var(--white);
     font-family:'Manrope',system-ui,-apple-system,sans-serif;
@@ -115,8 +129,8 @@
   .vcard video,.vcard .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .vcard .poster{background:linear-gradient(130deg,#12302a,#0a1a17)}
   .vcard .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,16,14,.72) 0%,rgba(6,16,14,.25) 45%,transparent 70%);z-index:2}
-  .vcard .ov-text{position:absolute;left:26px;top:30px;z-index:3;max-width:60%}
-  .vcard .ov-text .l{display:inline-block;background:#0B1818;color:#fff;font-weight:800;font-size:clamp(20px,2.5vw,30px);
+  .vcard .ov-text{position:absolute;left:24px;top:26px;z-index:3;max-width:48%}
+  .vcard .ov-text .l{display:inline-block;background:#0B1818;color:#fff;font-weight:800;font-size:clamp(17px,2.05vw,25px);
     letter-spacing:-.02em;line-height:1.26;padding:2px 10px;border-radius:5px;margin-bottom:5px}
   .vcard .ov-text .l.plain{background:transparent;padding-left:0}
   .vcard .ov-text .l.lime{color:var(--lime);background:#0B1818}
@@ -238,6 +252,23 @@
   @media(max-width:860px){.g-wide,.g-nar,.g-half,.g-third{grid-column:span 6}}
   @media(max-width:560px){.g-wide,.g-nar,.g-half,.g-third{grid-column:span 12}}
 
+  /* udemy course tile (bespoke) */
+  .udemy-tile{padding:18px 18px 17px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;
+    background:radial-gradient(135% 95% at 110% -10%,rgba(110,209,144,.22),transparent 54%),linear-gradient(165deg,#163d2f,#0a1c19)}
+  .udemy-tile::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;
+    background-image:linear-gradient(rgba(110,209,144,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(110,209,144,.06) 1px,transparent 1px);
+    background-size:26px 26px;mask-image:linear-gradient(#000,transparent 72%)}
+  .udemy-tile>*{position:relative;z-index:1}
+  .ut-top{display:flex;align-items:center;justify-content:space-between}
+  .ut-plat{font-weight:800;font-size:13.5px;letter-spacing:-.02em;color:#0B1818;background:var(--white);padding:3px 9px;border-radius:6px}
+  .ut-live{font-size:10px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--mint);display:inline-flex;align-items:center;gap:5px}
+  .ut-chart{margin:4px 0 0}
+  .ut-chart svg{width:100%;height:auto;display:block}
+  .ut-title{font-weight:800;font-size:clamp(19px,2.2vw,24px);line-height:1.08;letter-spacing:-.02em;color:#fff}
+  .ut-title span{display:block;font-weight:600;font-size:.6em;color:var(--mint);margin-top:5px;letter-spacing:0}
+  .ut-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+  .ut-meta span{font-size:10px;font-weight:700;letter-spacing:.02em;color:rgba(254,250,245,.9);background:var(--mint-soft);border:1px solid var(--mint-line);border-radius:999px;padding:4px 9px}
+
   /* fit cards (numbered) */
   .fit-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
   @media(max-width:760px){.fit-grid{grid-template-columns:1fr}}
@@ -300,6 +331,7 @@
     <a href="#podcast">Podcast engine</a>
     <a href="#fit">Where I fit</a>
     <a href="#plan">First 90 days</a>
+    <a href="assets/Masoom-Agarwal-Resume.pdf" download>Résumé&nbsp;↓</a>
   </div>
   <a href="#ask" class="nav-cta">Let's talk →</a>
 </nav>
@@ -319,7 +351,8 @@
         </div>
         <div class="cta-row">
           <a href="#proof" class="btn btn-lime">See the proof <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-          <a href="#why" class="btn btn-ghost">Why Mesa, why me</a>
+          <a href="#ask" class="btn btn-ghost">Why Mesa, why me</a>
+          <a href="assets/Masoom-Agarwal-Resume.pdf" download class="btn btn-dark">Résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         </div>
         <div class="tag-row">
           <span class="pill plain">Learn by building</span>
@@ -401,8 +434,8 @@
     </div>
     <div class="statwrap">
       <div class="stat-grid rv d1">
-        <div class="stat"><div class="n" data-count="9.1" data-dec="1">0<span class="u">K</span></div><div class="l">Watch hours</div><div class="s">From a channel that began at 0.</div></div>
-        <div class="stat"><div class="n" data-count="1.6" data-dec="1">0<span class="u">L</span></div><div class="l">Total views</div><div class="s">Built & edited solo.</div></div>
+        <div class="stat"><div class="n"><span data-count="9.1" data-dec="1">0</span><span class="u">K</span></div><div class="l">Watch hours</div><div class="s">From a channel that began at 0.</div></div>
+        <div class="stat"><div class="n"><span data-count="1.6" data-dec="1">0</span><span class="u">L</span></div><div class="l">Total views</div><div class="s">Built & edited solo.</div></div>
         <div class="stat"><div class="n">+<span data-count="594">0</span></div><div class="l">Subscribers · 90 days</div><div class="s">Organic, no ad spend.</div></div>
         <div class="stat"><div class="n">₹<span data-count="20">0</span><span class="u">L</span></div><div class="l">Live student fund</div><div class="s">Real capital, public scoreboard.</div></div>
         <div class="stat"><div class="n"><span data-count="500">0</span>+</div><div class="l">Learners taught</div><div class="s">Sessions across DU & communities.</div></div>
@@ -500,8 +533,24 @@
         <div class="cap"><div class="k">The set</div><div class="t">A studio built to make serious finance feel premium — and make guests want to say yes.</div></div>
       </div>
       <div class="gcard g-nar rv d2">
-        <div class="im" style="aspect-ratio:3/4"><img src="assets/udemy-cover.jpg" alt="Udemy course cover"></div>
-        <div class="cap"><div class="k">Taught & shipped</div><div class="t">"Stock Market for Beginners to Pro" — a full course, live on Udemy.</div></div>
+        <div class="im udemy-tile" style="aspect-ratio:3/4">
+          <div class="ut-top"><span class="ut-plat">Udemy</span><span class="ut-live">● Live</span></div>
+          <div class="ut-mid">
+            <div class="ut-chart">
+              <svg viewBox="0 0 150 74" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect x="13" y="42" width="7" height="20" rx="1.5" fill="rgba(110,209,144,.22)"/>
+                <rect x="39" y="32" width="7" height="30" rx="1.5" fill="rgba(110,209,144,.20)"/>
+                <rect x="65" y="36" width="7" height="22" rx="1.5" fill="rgba(110,209,144,.20)"/>
+                <rect x="91" y="22" width="7" height="30" rx="1.5" fill="rgba(110,209,144,.20)"/>
+                <polyline points="8,58 34,48 60,52 86,32 112,38 139,14" stroke="#6ED190" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M125 14 H139 V28" stroke="#D9E38A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="ut-title">Stock Market<span>for Beginners → Pro</span></div>
+          </div>
+          <div class="ut-meta"><span>11 lectures</span><span>6h 11m</span><span>All levels</span></div>
+        </div>
+        <div class="cap"><div class="k">Taught &amp; shipped</div><div class="t">A complete investing course — scripted, recorded &amp; published solo.</div></div>
       </div>
       <div class="gcard g-third rv d1">
         <div class="im" style="aspect-ratio:16/10"><img src="assets/thumbnail.png" alt="You're Investing Wrong thumbnail"></div>
@@ -605,13 +654,14 @@
 </section>
 
 <!-- WHY + ASK -->
-<section class="section ask" id="why">
+<section class="section ask" id="ask">
   <div class="wrap">
     <div class="kicker rv" style="justify-content:center">08 — The ask</div>
     <h2 class="rv">The ask is simple: <span class="b">30 minutes.</span></h2>
     <p class="sub rv d1">Let me walk you through what I've built and where I'd move the needle fastest at Mesa. If I'm right, you'll have found someone who already believes what you believe — and has the receipts.</p>
     <div class="cta-row rv d1">
       <a href="mailto:agarwalmasoom633@gmail.com?subject=Founder's%20Office%20at%20Mesa%20—%20Masoom" class="btn btn-lime">Email me <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      <a href="assets/Masoom-Agarwal-Resume.pdf" download class="btn btn-ghost">Download résumé <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       <a href="https://www.linkedin.com/in/masoomagarwall/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
       <a href="https://indiainvestbetter.in/" target="_blank" rel="noopener" class="btn btn-ghost">India Invest Better</a>
     </div>
@@ -627,6 +677,7 @@
   <div class="wrap">
     <div class="fl">Made by Masoom Agarwal as a job application · Mesa's design language recreated as a work sample, not copied for reuse.</div>
     An independent concept — not affiliated with or endorsed by Mesa School of Business. ·
+    <a href="assets/Masoom-Agarwal-Resume.pdf" download>Download résumé</a> ·
     <a href="mailto:agarwalmasoom633@gmail.com">agarwalmasoom633@gmail.com</a>
   </div>
 </footer>
