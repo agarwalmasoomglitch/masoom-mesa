@@ -276,6 +276,33 @@
   .g-wide{grid-column:span 8}.g-nar{grid-column:span 4}.g-half{grid-column:span 6}.g-third{grid-column:span 4}
   @media(max-width:860px){.g-wide,.g-nar,.g-half,.g-third{grid-column:span 6}}
   @media(max-width:560px){.g-wide,.g-nar,.g-half,.g-third{grid-column:span 12}}
+  .gal-2{display:flex;flex-wrap:wrap;justify-content:center}
+  .gal-2 .gcard{flex:0 1 370px}
+
+  /* funnel section */
+  .funnel-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:40px;align-items:stretch}
+  @media(max-width:860px){.funnel-grid{grid-template-columns:1fr;gap:26px}}
+  .funnel-body{display:flex;flex-direction:column;justify-content:center}
+  .funnel-shot{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line-2);
+    box-shadow:0 34px 66px -34px rgba(0,0,0,.75);background:#06100e;aspect-ratio:4/5}
+  .funnel-shot img{width:100%;height:100%;object-fit:cover;object-position:left center;display:block}
+  .fs-tag{position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(4,12,10,.78);backdrop-filter:blur(5px);
+    border:1px solid var(--mint-line);color:var(--mint);font-size:11px;font-weight:700;padding:5px 11px;border-radius:999px}
+  .fsteps{display:flex;flex-direction:column;gap:12px}
+  .fstep{display:flex;gap:15px;align-items:flex-start;border:1px solid var(--line-2);background:var(--card);
+    border-radius:14px;padding:15px 17px;transition:border-color .3s,transform .3s var(--ease)}
+  .fstep:hover{border-color:var(--mint-line);transform:translateX(3px)}
+  .fnum{flex:none;width:33px;height:33px;border-radius:9px;background:var(--mint-soft);border:1px solid var(--mint-line);
+    color:var(--mint);font-weight:800;font-size:13.5px;display:grid;place-items:center;margin-top:1px}
+  .fstep b{display:block;font-size:15px;font-weight:800;color:#fff;line-height:1.25}
+  .fstep p{margin:3px 0 0;font-size:13.5px;color:var(--muted);line-height:1.5}
+  .mesa-funnel{margin-top:20px;border:1px solid var(--mint-line);border-radius:var(--r);padding:24px 26px;
+    background:linear-gradient(120deg,var(--mint-soft),transparent 80%)}
+  .mesa-funnel .mf-k{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);
+    display:flex;align-items:center;gap:10px;margin-bottom:11px}
+  .mesa-funnel .mf-k::before{content:"";width:22px;height:1px;background:var(--lime)}
+  .mesa-funnel p{margin:0;font-size:15.5px;color:rgba(254,250,245,.92);max-width:74ch;line-height:1.62}
+  .mesa-funnel p b{color:var(--mint);font-weight:700}
 
   /* udemy course tile (bespoke) */
   .udemy-tile{padding:18px 18px 17px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;
@@ -354,6 +381,7 @@
     <a href="#proof">Proof</a>
     <a href="#playbook">The playbook</a>
     <a href="#podcast">Podcast engine</a>
+    <a href="#funnel">The funnel</a>
     <a href="#fit">Where I fit</a>
     <a href="#plan">First 90 days</a>
     <a href="assets/Masoom-Agarwal-Resume.pdf" download>Résumé&nbsp;↓</a>
@@ -540,8 +568,8 @@
           <div class="plate"><span class="tag">The forensic analyst</span><div class="nm">Nitin Mangal</div><div class="rl">Equity research &amp; forensic accounting</div></div>
         </a>
         <div class="g-steps">
-          <div class="big">I don't have an audience.<br>I have <span style="color:var(--mint)">access.</span></div>
-          <div class="flow">A sharp ask <b>→</b> a real interview <b>→</b> trust that transfers <b>→</b> the next yes.</div>
+          <div class="big">No subscribers.<br>Yet India's top names <span style="color:var(--mint)">said yes.</span></div>
+          <div class="flow">No audience to offer, no agency behind me — and I still got India's leading economist and a top forensic analyst on camera. <b>The ask did the work, not the following.</b></div>
         </div>
       </div>
       <div class="pfoot">→ Landing busy, high-status people on camera cold is the least-teachable part of Mesa's model. <b>I've proven I can do it — with nothing to offer but the quality of the ask.</b></div>
@@ -555,9 +583,9 @@
     <div class="kicker rv">05 — A peek at the work</div>
     <div class="shead">
       <h2 class="rv">Not slides about the work. <b class="b">The work.</b></h2>
-      <p class="side rv d1">The course, the funnel, the operator — all shipped solo. The craft a growth-and-content hire brings, shown not claimed.</p>
+      <p class="side rv d1">The course and the operator — both shipped solo. The craft a growth-and-content hire brings, shown not claimed.</p>
     </div>
-    <div class="gal">
+    <div class="gal gal-2">
       <div class="gcard g-third rv d1">
         <div class="im udemy-tile" style="aspect-ratio:3/4">
           <div class="ut-top"><span class="ut-plat">Udemy</span><span class="ut-live">● Live</span></div>
@@ -579,10 +607,6 @@
         <div class="cap"><div class="k">Taught &amp; shipped</div><div class="t">A complete investing course — scripted, recorded &amp; published solo.</div></div>
       </div>
       <div class="gcard g-third rv d2">
-        <div class="im" style="aspect-ratio:3/4"><img src="assets/cta-clean.jpg" alt="End-of-video call-to-action: link in the description, then fill the form" style="object-position:left center"></div>
-        <div class="cap"><div class="k">The funnel</div><div class="t">Every video ends in a conversion path — watch → form → learner.</div></div>
-      </div>
-      <div class="gcard g-third rv d3">
         <div class="im" style="aspect-ratio:3/4"><img src="assets/me.jpg" alt="Masoom Agarwal"></div>
         <div class="cap"><div class="k">The operator</div><div class="t">One person doing the job of a small team — and enjoying it.</div></div>
       </div>
@@ -590,10 +614,39 @@
   </div>
 </section>
 
+<!-- FUNNEL -->
+<section class="section" id="funnel">
+  <div class="wrap">
+    <div class="kicker rv">06 — Top of the funnel</div>
+    <div class="shead">
+      <h2 class="rv">With <b class="b">zero ad spend</b>, every video becomes a lead.</h2>
+      <p class="side rv d1">Attention is easy to rent and hard to convert. I built a path that turns a casual viewer into a named lead for my course — the exact machine Mesa needs for admissions.</p>
+    </div>
+    <div class="funnel-grid rv d1">
+      <div class="funnel-shot">
+        <img src="assets/cta-clean.jpg" alt="End-of-video call-to-action: link in the description, then fill the form">
+        <span class="fs-tag">In-video CTA · on every upload</span>
+      </div>
+      <div class="funnel-body">
+        <div class="fsteps">
+          <div class="fstep"><span class="fnum">01</span><div><b>Free value, in public</b><p>Finance content that actually teaches — the honest hook that earns the click.</p></div></div>
+          <div class="fstep"><span class="fnum">02</span><div><b>A CTA inside every video</b><p>"Want to learn it properly? Link in the description." Attention is pointed somewhere.</p></div></div>
+          <div class="fstep"><span class="fnum">03</span><div><b>Link → form</b><p>The description link drops them onto a form — I capture an intent-rich, named lead.</p></div></div>
+          <div class="fstep"><span class="fnum">04</span><div><b>Form → learner</b><p>Qualified leads convert into paid course enrolments. No ad budget, ever.</p></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="mesa-funnel rv d1">
+      <div class="mf-k">What this unlocks for Mesa</div>
+      <p>Mesa's hardest growth problem is the same shape: turn strangers into qualified applicants. I'd build Mesa an <b>owned</b> top-of-funnel — founder-led content that earns attention, a clear in-content CTA, and a measured path from <b>view → application → enrolment</b> — so admissions stops renting ads and starts compounding its own audience.</p>
+    </div>
+  </div>
+</section>
+
 <!-- FIT -->
 <section class="section" id="fit">
   <div class="wrap">
-    <div class="kicker rv">06 — Where I plug into Mesa</div>
+    <div class="kicker rv">07 — Where I plug into Mesa</div>
     <div class="shead">
       <h2 class="rv">One role I'm aiming for. <b class="b">Four I've already rehearsed, solo.</b></h2>
       <p class="side rv d1">I want the Founder's Office — the generalist seat that owns ambiguous, high-leverage problems end to end. But I'd bring proof to any of these.</p>
@@ -639,7 +692,7 @@
 <!-- FIRST 90 DAYS -->
 <section class="section" id="plan">
   <div class="wrap">
-    <div class="kicker rv">07 — My first 90 days</div>
+    <div class="kicker rv">08 — My first 90 days</div>
     <div class="shead">
       <h2 class="rv">I don't need onboarding to <b class="b">start creating value.</b></h2>
       <p class="side rv d1">A concrete plan to de-risk the hire. The specifics would flex with the role; the bias to ship wouldn't.</p>
@@ -678,7 +731,7 @@
 <!-- WHY + ASK -->
 <section class="section ask" id="ask">
   <div class="wrap">
-    <div class="kicker rv" style="justify-content:center">08 — The ask</div>
+    <div class="kicker rv" style="justify-content:center">09 — The ask</div>
     <h2 class="rv">The ask is simple: <span class="b">30 minutes.</span></h2>
     <p class="sub rv d1">Let me walk you through what I've built and where I'd move the needle fastest at Mesa. If I'm right, you'll have found someone who already believes what you believe — and has the receipts.</p>
     <div class="cta-row rv d1">
