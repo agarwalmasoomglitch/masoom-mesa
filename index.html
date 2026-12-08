@@ -231,24 +231,24 @@
   .feat .body h3 .b{color:var(--mint)}
   .feat .sub{color:var(--muted);margin:16px 0 26px;font-size:15px;max-width:46ch}
   .fcards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-  .fcards.wide{grid-template-columns:repeat(4,1fr);margin-top:26px}
-  @media(max-width:900px){.fcards.wide{grid-template-columns:1fr 1fr}}
-  @media(max-width:460px){.fcards{grid-template-columns:1fr}.fcards.wide{grid-template-columns:1fr}}
-
-  /* thumbnail wall */
-  .tw{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  @media(max-width:900px){.tw{grid-template-columns:repeat(2,1fr)}}
-  @media(max-width:430px){.tw{gap:10px}}
-  .tw-card{position:relative;display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line-2);aspect-ratio:16/9;background:#06100e;transition:transform .45s var(--ease),border-color .45s,box-shadow .45s}
-  .tw-card:hover{transform:translateY(-5px);border-color:var(--mint-line);box-shadow:0 22px 44px -26px rgba(0,0,0,.75)}
-  .tw-card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s var(--ease)}
-  .tw-card:hover img{transform:scale(1.055)}
-  .tw-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 52%,rgba(4,12,10,.78));opacity:.65;transition:opacity .35s}
-  .tw-card:hover::after{opacity:.9}
-  .tw-tag{position:absolute;left:9px;top:9px;z-index:2;background:var(--lime);color:#17261a;font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:3px 9px;border-radius:999px}
-  .tw-play{position:absolute;right:10px;bottom:10px;z-index:2;width:30px;height:30px;border-radius:50%;background:rgba(0,0,0,.52);backdrop-filter:blur(4px);display:grid;place-items:center}
-  .tw-play svg{width:12px;height:12px;margin-left:1px;fill:#fff}
-  .pfoot{margin-top:26px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;max-width:none}
+  /* guest feature */
+  .guests{display:flex;flex-direction:column;gap:16px;margin-top:6px}
+  .gbanner{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line-2);display:block;background:#06100e;transition:transform .45s var(--ease),border-color .45s,box-shadow .45s}
+  .gbanner:hover,.gcardx:hover{transform:translateY(-4px);border-color:var(--mint-line);box-shadow:0 22px 44px -26px rgba(0,0,0,.7)}
+  .gbanner img,.g-nitin img{width:100%;height:auto;display:block}
+  .grow2{display:grid;grid-template-columns:1.6fr 1fr;gap:16px;align-items:stretch}
+  @media(max-width:820px){.grow2{grid-template-columns:1fr}}
+  .gcardx{position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--line-2);background:#06100e;display:block;transition:transform .45s var(--ease),border-color .45s,box-shadow .45s}
+  .plate{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:46px 18px 15px;background:linear-gradient(180deg,transparent,rgba(4,12,10,.92));color:var(--white)}
+  .plate .tag{display:inline-block;background:var(--lime);color:#17261a;font-size:10px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:3px 9px;border-radius:999px;margin-bottom:8px}
+  .plate .nm{font-size:19px;font-weight:800;line-height:1.1}
+  .plate .rl{font-size:12.5px;color:var(--mint);margin-top:3px}
+  .badge-views{position:absolute;right:12px;top:12px;z-index:2;background:rgba(4,12,10,.72);backdrop-filter:blur(5px);border:1px solid var(--lime);color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.02em;padding:5px 11px;border-radius:999px}
+  .g-steps{border:1px solid var(--mint-line);background:var(--mint-soft);border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+  .g-steps .big{font-size:clamp(17px,1.8vw,21px);font-weight:800;color:var(--white);line-height:1.25}
+  .g-steps .flow{font-size:14px;color:var(--mint);font-weight:700;line-height:1.5}
+  .g-steps .flow b{color:var(--white)}
+  .pfoot{margin-top:16px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
   .pfoot b{color:var(--white)}
   .fc{background:var(--mint-soft);border:1px solid var(--mint-line);border-radius:14px;padding:16px 17px}
   .fc .t{font-weight:800;color:var(--mint);font-size:14.5px;margin-bottom:5px}
@@ -511,31 +511,32 @@
   </div>
 </section>
 
-<!-- PODCAST ENGINE -->
+<!-- GUEST ENGINE -->
 <section class="section" id="podcast">
   <div class="wrap">
-    <div class="kicker rv">04 — The content & founder-relations engine</div>
+    <div class="kicker rv">04 — The guest engine</div>
     <div class="shead">
-      <h2 class="rv">I get finance experts on camera — <b class="b">with zero audience.</b></h2>
-      <p class="side rv d1">The channel is my go-to-market, research and network at once — the exact muscle Mesa flexes to bring builders to campus. Every title, thumbnail and edit, made solo.</p>
+      <h2 class="rv">I got India's <b class="b">leading economist</b> on camera. And a top <b class="b">forensic analyst.</b></h2>
+      <p class="side rv d1">No agency, no audience — just a question worth their time. One conversation crossed <b style="color:var(--white)">150K+ views</b>. It's the exact muscle Mesa uses to bring founders to campus.</p>
     </div>
-    <div class="tw rv d1">
-      <a class="tw-card" href="https://youtu.be/fkTRIGuE2oA" target="_blank" rel="noopener"><span class="tw-tag">★ Guest</span><img src="assets/episodes/nitin-mangal.jpg" alt="Episode with equity-research analyst Nitin Mangal" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/8Uw-WJoNgxU" target="_blank" rel="noopener"><img src="assets/episodes/mf-managers.jpg" alt="Episode on why most mutual-fund managers underperform" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/fH67VD2SL4A" target="_blank" rel="noopener"><img src="assets/episodes/hospital-stock.jpg" alt="Episode analysing a hospital stock" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/atjrE4vRy5I" target="_blank" rel="noopener"><img src="assets/episodes/forensic.jpg" alt="Episode on forensic accounting and spotting frauds" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/hHlvFIEOBPc" target="_blank" rel="noopener"><img src="assets/episodes/pe-ratio.jpg" alt="Episode explaining the P/E ratio" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/LaQmbSlNScU" target="_blank" rel="noopener"><img src="assets/episodes/india-2026.jpg" alt="Episode on India's market outlook for 2026" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/XIt9GUpw09s" target="_blank" rel="noopener"><img src="assets/episodes/capital-cycle.jpg" alt="Episode on the capital cycle" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
-      <a class="tw-card" href="https://youtu.be/P7ESHDAHC2U" target="_blank" rel="noopener"><img src="assets/episodes/balance-sheet.jpg" alt="Episode on how to read a balance sheet" loading="lazy"><span class="tw-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></a>
+    <div class="guests rv d1">
+      <a class="gbanner" href="https://www.youtube.com/@Indiainvestbetter" target="_blank" rel="noopener">
+        <span class="badge-views">▶ 150K+ views</span>
+        <img src="assets/podcast-wide-2.jpg" alt="Masoom interviewing economist Prof. Arun Kumar on the India Invest Better podcast" loading="lazy">
+        <div class="plate"><span class="tag">The economist</span><div class="nm">Prof. Arun Kumar</div><div class="rl">Ex-JNU professor · India's foremost authority on the black economy</div></div>
+      </a>
+      <div class="grow2">
+        <a class="gcardx g-nitin" href="https://youtu.be/fkTRIGuE2oA" target="_blank" rel="noopener">
+          <img src="assets/episodes/nitin-mangal.jpg" alt="Episode with forensic analyst Nitin Mangal" loading="lazy">
+          <div class="plate"><span class="tag">The forensic analyst</span><div class="nm">Nitin Mangal</div><div class="rl">Equity research &amp; forensic accounting</div></div>
+        </a>
+        <div class="g-steps">
+          <div class="big">I don't have an audience.<br>I have <span style="color:var(--mint)">access.</span></div>
+          <div class="flow">A sharp ask <b>→</b> a real interview <b>→</b> trust that transfers <b>→</b> the next yes.</div>
+        </div>
+      </div>
+      <div class="pfoot">→ Landing busy, high-status people on camera cold is the least-teachable part of Mesa's model. <b>I've proven I can do it — with nothing to offer but the quality of the ask.</b></div>
     </div>
-    <div class="fcards wide rv d2">
-      <div class="fc"><div class="t">01 · A sharp ask</div><div class="d">Cold outreach to analysts, fund managers and bankers — framed as a conversation worth their time, not a favour.</div></div>
-      <div class="fc"><div class="t">02 · A real interview</div><div class="d">They come on camera. The quality of the questions earns the next yes before the episode even airs.</div></div>
-      <div class="fc"><div class="t">03 · Trust transfers</div><div class="d">Their name lends authority; their audience meets mine. Credibility compounds.</div></div>
-      <div class="fc"><div class="t">04 · The flywheel</div><div class="d">"I just spoke with ___" turns the next cold ask warm. The network builds itself.</div></div>
-    </div>
-    <div class="pfoot rv">→ Landing busy, high-status builders on camera is the hardest, least-teachable part of Mesa's model. <b>I've proven I can do it cold — with nothing to offer but the quality of the ask.</b></div>
   </div>
 </section>
 
@@ -545,14 +546,10 @@
     <div class="kicker rv">05 — A peek at the work</div>
     <div class="shead">
       <h2 class="rv">Not slides about the work. <b class="b">The work.</b></h2>
-      <p class="side rv d1">Thumbnails, sets, scripts, analytics — all made solo. The craft a growth-and-content hire brings, shown rather than claimed.</p>
+      <p class="side rv d1">The course, the funnel, the operator — all shipped solo. The craft a growth-and-content hire brings, shown not claimed.</p>
     </div>
     <div class="gal">
-      <div class="gcard g-wide rv d1">
-        <div class="im" style="aspect-ratio:16/7"><img src="assets/podcast-wide-2.jpg" alt="Podcast studio set"></div>
-        <div class="cap"><div class="k">The set</div><div class="t">A studio built to make serious finance feel premium — and make guests want to say yes.</div></div>
-      </div>
-      <div class="gcard g-nar rv d2">
+      <div class="gcard g-third rv d1">
         <div class="im udemy-tile" style="aspect-ratio:3/4">
           <div class="ut-top"><span class="ut-plat">Udemy</span><span class="ut-live">● Live</span></div>
           <div class="ut-mid">
@@ -572,16 +569,12 @@
         </div>
         <div class="cap"><div class="k">Taught &amp; shipped</div><div class="t">A complete investing course — scripted, recorded &amp; published solo.</div></div>
       </div>
-      <div class="gcard g-third rv d1">
-        <div class="im" style="aspect-ratio:16/10"><img src="assets/episodes/reject-stocks.jpg" alt="The art of rejecting a stock — video thumbnail"></div>
-        <div class="cap"><div class="k">The hook</div><div class="t">Thumbnails & titles engineered for the click — then the retention.</div></div>
-      </div>
       <div class="gcard g-third rv d2">
-        <div class="im" style="aspect-ratio:16/10"><img src="assets/cta-frame.jpg" alt="Content call-to-action frame"></div>
+        <div class="im" style="aspect-ratio:3/4"><img src="assets/cta-frame.jpg" alt="Content call-to-action frame"></div>
         <div class="cap"><div class="k">The funnel</div><div class="t">Every video ends in a conversion path — watch → form → learner.</div></div>
       </div>
       <div class="gcard g-third rv d3">
-        <div class="im" style="aspect-ratio:16/10"><img src="assets/me.jpg" alt="Masoom Agarwal"></div>
+        <div class="im" style="aspect-ratio:3/4"><img src="assets/me.jpg" alt="Masoom Agarwal"></div>
         <div class="cap"><div class="k">The operator</div><div class="t">One person doing the job of a small team — and enjoying it.</div></div>
       </div>
     </div>
